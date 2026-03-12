@@ -1,0 +1,12 @@
+import express from "express";
+import { loginUser, registerUser, verifyEmail } from "../controllers/authcontroller.js";
+
+
+const router = express.Router();
+
+
+router.post("/register", registerUser);
+router.get("/verify-email/:token", verifyEmail);
+router.post("/login", loginUser);
+
+export default router;
